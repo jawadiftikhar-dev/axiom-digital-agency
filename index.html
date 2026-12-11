@@ -1,0 +1,659 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Axiom Studio is a free, open-source multipage creative agency website template built with HTML, CSS and vanilla JavaScript. Download it, customize it, or hire the developer." />
+    <meta name="keywords" content="free website template, agency website template, HTML CSS JavaScript template, creative agency, web design, branding, UI UX, motion design" />
+    <meta name="author" content="Jawad Iftikhar" />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:title" content="Axiom Studio — Creative Agency Website Template (Free Download)" />
+    <meta property="og:description"
+        content="A free, open-source multipage digital agency template. HTML, CSS, vanilla JS, SEO-ready, accessible and fully responsive." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Axiom Studio" />
+    <meta property="og:locale" content="en_GB" />
+    <meta property="og:url" content="https://jawadiftikhar-dev.github.io/axiom-digital-agency/" />
+    <meta property="og:image" content="https://jawadiftikhar-dev.github.io/axiom-digital-agency/assets/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Axiom Studio — creative digital agency template" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Axiom Studio — Creative Agency Website Template" />
+    <meta name="twitter:description"
+        content="Free multipage agency template built with HTML, CSS and vanilla JavaScript." />
+    <meta name="twitter:image" content="https://jawadiftikhar-dev.github.io/axiom-digital-agency/assets/og-image.png" />
+    <meta name="theme-color" content="#0a0a0a" />
+    <title>Axiom Studio — Creative Agency Website Template | Free Download</title>
+
+
+    <link rel="canonical" href="https://jawadiftikhar-dev.github.io/axiom-digital-agency/" />
+    <link rel="alternate" type="application/rss+xml" title="Axiom Journal" href="./feed.xml" />
+
+    <!-- Fonts -->
+    <!-- Fonts are self-hosted in /fonts (SIL OFL) -->
+    <link rel="preload" href="./fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./fonts/playfair-var-latin.woff2" as="font" type="font/woff2" crossorigin />
+
+    <!-- Favicons -->
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
+
+    <!-- STYLES .CSS -->
+    <!-- Shared design system (cacheable across every page) -->
+    <link rel="stylesheet" href="./styles/base.css" />
+
+    <!-- Deferred (non‑blocking) CSS for the rest of the page -->
+    <link rel="stylesheet" href="./styles/helpers.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="./styles/components.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="./styles/sections.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="./styles/interaction.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="./styles/responsive.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="./styles/pages.css" media="print" onload="this.media='all'">
+
+    <noscript>
+        <link rel="stylesheet" href="./styles/helpers.css">
+        <link rel="stylesheet" href="./styles/components.css">
+        <link rel="stylesheet" href="./styles/sections.css">
+        <link rel="stylesheet" href="./styles/interaction.css">
+        <link rel="stylesheet" href="./styles/responsive.css">
+        <link rel="stylesheet" href="./styles/pages.css">
+    </noscript>
+
+    <!-- JSON-LD Structured Data for SEO -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://jawadiftikhar-dev.github.io/axiom-digital-agency/#organization",
+            "name": "Axiom Studio",
+            "description": "Award-winning creative digital agency specializing in brand identity, web design, product design and motion experiences.",
+            "image": "https://jawadiftikhar-dev.github.io/axiom-digital-agency/assets/og-image.png",
+            "logo": "https://jawadiftikhar-dev.github.io/axiom-digital-agency/assets/apple-touch-icon.png",
+            "url": "https://jawadiftikhar-dev.github.io/axiom-digital-agency/",
+            "email": "hello@axiom.studio",
+            "telephone": "+442055550142",
+            "foundingDate": "2015",
+            "priceRange": "$$$",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "23 Shoreditch High Street",
+              "addressLocality": "London",
+              "postalCode": "E1 6PJ",
+              "addressCountry": "GB"
+            },
+            "areaServed": ["GB", "US", "JP"],
+            "sameAs": [
+              "https://twitter.com/axiomstudio",
+              "https://www.instagram.com/axiomstudio",
+              "https://linkedin.com/company/axiomstudio",
+              "https://github.com/jawadiftikhar-dev"
+            ],
+            "openingHoursSpecification": {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+              "opens": "09:00",
+              "closes": "18:00"
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://jawadiftikhar-dev.github.io/axiom-digital-agency/#website",
+            "url": "https://jawadiftikhar-dev.github.io/axiom-digital-agency/",
+            "name": "Axiom Studio",
+            "publisher": { "@id": "https://jawadiftikhar-dev.github.io/axiom-digital-agency/#organization" },
+            "inLanguage": "en"
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://jawadiftikhar-dev.github.io/axiom-digital-agency/#webpage",
+            "url": "https://jawadiftikhar-dev.github.io/axiom-digital-agency/",
+            "name": "Axiom Studio — Creative Agency Website Template",
+            "isPartOf": { "@id": "https://jawadiftikhar-dev.github.io/axiom-digital-agency/#website" },
+            "isAccessibleForFree": true,
+            "license": "https://github.com/jawadiftikhar-dev/axiom-digital-agency/blob/main/LICENSE",
+            "primaryImageOfPage": "https://jawadiftikhar-dev.github.io/axiom-digital-agency/assets/og-image.png"
+          }
+        ]
+      }
+    </script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <!-- Noise Overlay -->
+    <div class="noise-overlay" aria-hidden="true"></div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="customCursor" aria-hidden="true"></div>
+
+    <!-- Preloader -->
+    <div class="preloader special" id="preloader" role="status" aria-label="Loading">
+        <canvas class="footerParticleText footer-particle-canvas" aria-hidden="true"></canvas>
+        <div class="preloader-bar"><span id="preloaderBar"></span></div>
+        <div class="preloader-percent" id="preloaderPercent">0%</div>
+    </div>
+
+    <!-- ===================== NAVIGATION ===================== -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-inner">
+            <a href="./index.html" class="nav-logo" aria-label="Axiom Studio Home">
+                <span class="brand-mark" aria-hidden="true"></span>AXIOM
+            </a>
+            <nav class="nav-links" aria-label="Main navigation">
+                <a class="magneticAffect" href="./work.html">Work</a>
+                <a class="magneticAffect" href="./services.html">Services</a>
+                <a class="magneticAffect" href="./about.html">About</a>
+                <a class="magneticAffect" href="./team.html">Team</a>
+                <a class="magneticAffect" href="./journal.html">Journal</a>
+                <a class="magneticAffect" href="./contact.html">Contact</a>
+
+                <span class="nav-cta">
+                    <a class="nav-download" href="https://github.com/jawadiftikhar-dev/axiom-digital-agency"
+                        target="_blank" rel="noopener" aria-label="Download this free template on GitHub">
+                        <span aria-hidden="true">↓</span>
+                    </a>
+                    <a href="./contact.html" class="btn btn-primary">Start a project <span class="arrow"
+                            aria-hidden="true">↗</span></a>
+                </span>
+            </nav>
+            <button class="hamburger" id="hamburger" type="button" aria-label="Open menu" aria-expanded="false"
+                aria-controls="mobileMenu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+        <a class="magneticAffect" href="./work.html">Work</a>
+        <a class="magneticAffect" href="./services.html">Services</a>
+        <a class="magneticAffect" href="./about.html">About</a>
+        <a class="magneticAffect" href="./team.html">Team</a>
+        <a class="magneticAffect" href="./journal.html">Journal</a>
+        <a class="magneticAffect" href="./contact.html">Contact</a>
+        <a class="magneticAffect" href="./pricing.html">Pricing</a>
+        <a class="magneticAffect" href="https://github.com/jawadiftikhar-dev/axiom-digital-agency" target="_blank"
+            rel="noopener">Download Template</a>
+    </nav>
+
+    <!-- ===================== Main Body ===================== -->
+    <main id="main-content" tabindex="-1">
+        <!-- ===================== SECTION 1: HERO ===================== -->
+
+        <section class="hero" id="hero" aria-labelledby="hero-heading">
+            <div class="hero-bg-grid" aria-hidden="true"></div>
+            <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
+            <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
+            <div class="hero-orb hero-orb-3" aria-hidden="true"></div>
+
+            <div class="container hero-content">
+                <div class="hero-badge special">
+                    <span class="badge-dot" aria-hidden="true"></span>
+                    <span>Award-Winning Creative Studio · Est. 2015</span>
+                </div>
+
+                <div class="heroMain">
+                    <h1 id="hero-heading">
+                        <span class="line"><span>We design</span></span>
+                        <span class="line"><span><em class="special emText">digital</em>
+                                experiences</span></span>
+                        <span class="line"><span>that <em>captivate.</em></span></span>
+                    </h1>
+
+                    <div class="hero-shape special" aria-hidden="true">
+                        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <path id="circlePath" d="M 100, 100 m -55, 0 a 55,55 0 1,1 110,0 a 55,55 0 1,1 -110,0">
+                                </path>
+                            </defs>
+                            <text font-family="DM Mono, monospace" font-size="20" fill="#ffffff" letter-spacing="2">
+                                <textPath href="#circlePath">
+                                    DESIGN · CREATE · LAUNCH .
+                                </textPath>
+                            </text>
+                            <text font-family="DM Mono, monospace" font-size="12" fill="#ffffff" letter-spacing="3"
+                                dy="-30">
+                                <textPath href="#circlePath">
+                                    CREATIVE STUDIO · AXIOM · EST 2015 ·
+                                </textPath>
+                            </text>
+                            <circle cx="100" cy="100" r="24" fill="var(--accent-primary)" />
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="hero-bottom">
+                    <p class="hero-desc">
+                        We're a multidisciplinary design studio crafting brands, websites,
+                        and motion experiences for forward-thinking companies worldwide.
+                    </p>
+                    <div class="hero-stats">
+                        <div class="hero-stat-item">
+                            <div class="stat-number special" data-target="230" data-suffix="+">
+                                230+
+                            </div>
+                            <div class="stat-label">Projects delivered</div>
+                        </div>
+                        <div class="hero-stat-item">
+                            <div class="stat-number special" data-target="45" data-suffix="">
+                                45
+                            </div>
+                            <div class="stat-label">Awards won</div>
+                        </div>
+                    </div>
+                    <div class="hero-actions">
+                        <a href="#work" class="btn btn-primary">View our work
+                            <span class="arrow" aria-hidden="true">↗</span></a>
+                        <a href="./contact.html" class="btn btn-outline">Start a project
+                            <span class="arrow" aria-hidden="true">↗</span></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== SECTION 2: MARQUEE ===================== -->
+
+        <div class="marquee-section" aria-hidden="true">
+            <div class="marquee-track">
+                <span class="marquee-item">
+                    <div class="special marquee-imp">
+                        <span class="marquee-dot"></span> <em>Web Design</em>
+                    </div>
+                    <span class="marquee-dot"></span>Brand Identity
+                    <span class="marquee-dot"></span> Motion Graphics
+                    <div class="special marquee-imp">
+                        <span class="marquee-dot"></span> <em>Art Direction</em>
+                    </div>
+                    <span class="marquee-dot"></span> Strategy
+                    <span class="marquee-dot"></span> UX Research
+                    <div class="special marquee-imp">
+                        <span class="marquee-dot"></span> <em>3D Immersive</em>
+                    </div>
+                    <span class="marquee-dot"></span> Creative Coding
+                    <span class="marquee-dot"></span> Digital Experiences
+                </span>
+                <span class="marquee-item">
+                    <div class="special marquee-imp">
+                        <span class="marquee-dot"></span> <em>Web Design</em>
+                    </div>
+                    <span class="marquee-dot"></span>Brand Identity
+                    <span class="marquee-dot"></span> Motion Graphics
+                    <div class="special marquee-imp">
+                        <span class="marquee-dot"></span> <em>Art Direction</em>
+                    </div>
+                    <span class="marquee-dot"></span> Strategy
+                    <span class="marquee-dot"></span> UX Research
+                    <div class="special marquee-imp">
+                        <span class="marquee-dot"></span> <em>3D Immersive</em>
+                    </div>
+                    <span class="marquee-dot"></span> Creative Coding
+                    <span class="marquee-dot"></span> Digital Experiences
+                </span>
+            </div>
+        </div>
+
+        <!-- ===================== SECTION 3: ABOUT / MISSION ===================== -->
+
+        <section class="section-padding" id="about" aria-labelledby="about-heading">
+            <div class="container about-grid">
+                <div class="reveal-up about-grid-left">
+                    <div class="section-label special"><span>01 — About</span></div>
+                    <h2 id="about-heading" class="section-title">
+                        A small studio with <em class="special">oversized</em> ambitions.
+                    </h2>
+                    <div class="about-actions">
+                        <a href="./about.html" class="btn btn-primary">About the studio <span class="arrow"
+                                aria-hidden="true">↗</span></a>
+                        <a href="./team.html" class="btn btn-outline">Meet the team <span class="arrow"
+                                aria-hidden="true">↗</span></a>
+                    </div>
+                </div>
+
+                <div class="about-right reveal-up">
+                    <p>
+                        <em class="special">F</em>or over a decade, we've partnered with
+                        founders, creative directors, and product teams to translate
+                        complex ideas into clear, beautiful, useful digital experiences.
+                        We obsess over craft, but never lose sight of the goals.
+                    </p>
+                    <p>
+                        Every project is led by senior designers. No handoffs to juniors,
+                        no bloated timelines — just sharp thinking, sharper execution, and
+                        work we're genuinely proud to ship.
+                    </p>
+                    <p>
+                        Three studios, nine time zones, one team.
+                        <a href="./contact.html">Find us in London, New York or Tokyo →</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== SECTION 4: SERVICES ===================== -->
+
+        <section class="section-padding" id="services" aria-labelledby="services-heading">
+            <div class="container">
+                <div class="reveal-up">
+                    <div class="section-label special"><span>02 — Services</span></div>
+                    <h2 id="services-heading" class="section-title">
+                        Capabilities that <em class="special">compound</em>.
+                    </h2>
+                    <p class="servicePara">
+                        End-to-end creative services designed to work together and amplify
+                        your brand at every touchpoint.
+                    </p>
+                </div>
+
+                <div class="services-bento stagger-children">
+                    <div class="service-card large">
+                        <span class="service-number">01</span>
+                        <div class="service-icon" aria-hidden="true"><span>◆</span></div>
+                        <h3>Brand Identity & Strategy</h3>
+                        <p>
+                            From naming and visual identity to brand architecture, we build
+                            systems that resonate emotionally and perform commercially.
+                        </p>
+                        <div class="service-tags">
+                            <span class="service-tag">Naming</span>
+                            <span class="service-tag">Logo Systems</span>
+                            <span class="service-tag">Guidelines</span>
+                            <span class="service-tag">Positioning</span>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <span class="service-number">02</span>
+                        <div class="service-icon" aria-hidden="true"><span>⬡</span></div>
+                        <h3>Web Design & Development</h3>
+                        <p>
+                            Performance-first websites, headless CMS, and e-commerce builds
+                            that convert.
+                        </p>
+                        <div class="service-tags">
+                            <span class="service-tag">Next.js</span>
+                            <span class="service-tag">Webflow</span>
+                            <span class="service-tag">Shopify</span>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <span class="service-number">03</span>
+                        <div class="service-icon" aria-hidden="true"><span>◎</span></div>
+                        <h3>Product & UX Design</h3>
+                        <p>
+                            Research-driven SaaS, mobile and AI product design from concept
+                            to launch.
+                        </p>
+                        <div class="service-tags">
+                            <span class="service-tag">UX Research</span>
+                            <span class="service-tag">Prototyping</span>
+                        </div>
+                    </div>
+
+                    <div class="service-card large">
+                        <span class="service-number">04</span>
+                        <div class="service-icon" aria-hidden="true"><span>▲</span></div>
+                        <h3>Motion & 3D Experiences</h3>
+                        <p>
+                            Brand films, micro-interactions, WebGL experiences, and
+                            immersive product reveals that make your audience feel something
+                            real.
+                        </p>
+                        <div class="service-tags">
+                            <span class="service-tag">Motion</span>
+                            <span class="service-tag">3D</span>
+                            <span class="service-tag">WebGL</span>
+                            <span class="service-tag">Video</span>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="u-text-center u-mt-8"><a class="btn btn-outline" href="./services.html">Explore all services
+                        <span class="arrow" aria-hidden="true">↗</span></a></p>
+            </div>
+        </section>
+
+        <!-- ===================== SECTION 5: SELECTED WORK ===================== -->
+
+        <section class="section-padding" id="work" aria-labelledby="work-heading">
+            <div class="container">
+                <div class="page-section-head">
+                    <div class="reveal-up">
+                        <div class="section-label special"><span>03 — Selected work</span></div>
+                        <h2 id="work-heading" class="section-title">
+                            Work that earns <em class="special">attention</em>.
+                        </h2>
+                    </div>
+                    <a class="btn btn-outline reveal-up" href="./work.html">View all work <span class="arrow"
+                            aria-hidden="true">↗</span></a>
+                </div>
+
+                <div class="work-grid">
+                    <article class="work-item special">
+                        <span class="work-year">2025 · Brand</span>
+                        <div class="work-img-wrap">
+                            <picture>
+                                <source srcset="./assets/work-1.avif" type="image/avif">
+                                <source srcset="./assets/work-1.webp" type="image/webp">
+                                <img src="./assets/work-1.jpg" alt="Halo Energy brand identity showcase" loading="lazy"
+                                    decoding="async" width="1200" height="627" />
+                            </picture>
+                            <div class="work-overlay">
+                                <a href="./case-studies.html#halo-energy" class="view-btn magneticAffect">View case
+                                    study →</a>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <p class="work-cat">Brand Identity</p>
+                            <h3>Halo Energy — A Radiant Rebrand</h3>
+                            <p class="work-desc">
+                                A complete identity system, motion language and conversion-focused
+                                website for a clean-energy category leader.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="work-item special">
+                        <span class="work-year">2024 · Product</span>
+                        <div class="work-img-wrap">
+                            <picture>
+                                <source srcset="./assets/work-3.avif" type="image/avif">
+                                <source srcset="./assets/work-3.webp" type="image/webp">
+                                <img src="./assets/work-3.jpg" alt="Pulse Analytics SaaS dashboard interface" loading="lazy"
+                                    decoding="async" width="1200" height="627" />
+                            </picture>
+                            <div class="work-overlay">
+                                <a href="./case-studies.html#pulse-analytics" class="view-btn magneticAffect">View case
+                                    study →</a>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <p class="work-cat">Product Design</p>
+                            <h3>Pulse Analytics — SaaS Dashboard</h3>
+                            <p class="work-desc">
+                                A data-rich, high-clarity dashboard system designed for fast
+                                decision-making and elegant information density.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="work-item special">
+                        <span class="work-year">2025 · Web</span>
+                        <div class="work-img-wrap">
+                            <picture>
+                                <source srcset="./assets/work-5.avif" type="image/avif">
+                                <source srcset="./assets/work-5.webp" type="image/webp">
+                                <img src="./assets/work-5.jpg" alt="Forma Studio design portfolio website" loading="lazy"
+                                    decoding="async" width="1200" height="627" />
+                            </picture>
+                            <div class="work-overlay">
+                                <a href="./case-studies.html#forma-studio" class="view-btn magneticAffect">View case
+                                    study →</a>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <p class="work-cat">Web Design</p>
+                            <h3>Forma Studio — Design Portfolio</h3>
+                            <p class="work-desc">
+                                A richly crafted portfolio website with modular storytelling,
+                                subtle motion and a clean editorial grid system.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== SECTION 6: CLIENTS ===================== -->
+
+        <section class="section-padding" aria-labelledby="clients-heading">
+            <div class="container">
+                <div class="reveal-up">
+                    <div class="section-label special"><span>04 — Clients</span></div>
+                    <h2 id="clients-heading" class="section-title">
+                        Trusted by brands that bet on <em class="special">design</em>.
+                    </h2>
+                </div>
+                <div class="clients-grid stagger-children" aria-label="Our past clients">
+                    <div class="client-cell">Halo</div>
+                    <div class="client-cell">Forma</div>
+                    <div class="client-cell">Drift</div>
+                    <div class="client-cell">Verge</div>
+                    <div class="client-cell">Pulse</div>
+                    <div class="client-cell">Atlas</div>
+                    <div class="client-cell">Nimbus</div>
+                    <div class="client-cell">Lumen</div>
+                    <div class="client-cell">Orbit</div>
+                    <div class="client-cell">Kindred</div>
+                    <div class="client-cell">North</div>
+                    <div class="client-cell">Sierra</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== SECTION 7: CTA ===================== -->
+
+        <section class="section-padding" id="cta" aria-labelledby="cta-heading">
+            <div class="container">
+                <div class="cta-banner reveal-up special">
+                    <h2 id="cta-heading">
+                        Have a <em>brief</em> ?<br />Have a <em>hunch</em> ?
+                    </h2>
+                    <p>
+                        We'd love to hear about your project. Let's see if there's a fit.
+                    </p>
+                    <a href="./contact.html" class="btn btn-primary">
+                        Start the conversation
+                        <span class="arrow" aria-hidden="true">↗</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+
+    <footer class="footer" role="contentinfo">
+        <div class="footer-bg-mesh" aria-hidden="true"></div>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="./index.html" class="nav-logo special" aria-label="Axiom Studio Home">
+                        <span class="brand-mark" aria-hidden="true"></span>AXIOM
+                    </a>
+                    <p>
+                        Award-winning creative digital agency designing brands, websites
+                        and motion experiences that move people and metrics. Independent
+                        since 2015.
+                    </p>
+                    <div class="footer-stats">
+                        <div class="footer-stat">
+                            <div class="num special">230+</div>
+                            <div class="label">Projects</div>
+                        </div>
+                        <div class="footer-stat">
+                            <div class="num special">11</div>
+                            <div class="label">Years</div>
+                        </div>
+                        <div class="footer-stat">
+                            <div class="num special">45</div>
+                            <div class="label">Awards</div>
+                        </div>
+                    </div>
+                    <a class="footer-theme-link" href="https://github.com/jawadiftikhar-dev/axiom-digital-agency"
+                        target="_blank" rel="noopener">Download this free template <span aria-hidden="true">↗</span></a>
+                </div>
+                <div class="footer-col">
+                    <h2>Studio</h2>
+                    <ul>
+                        <li><a class="magneticAffect" href="./about.html">About</a></li>
+                        <li><a class="magneticAffect" href="./team.html">Team</a></li>
+                        <li><a class="magneticAffect" href="./journal.html">Journal</a></li>
+                        <li><a class="magneticAffect" href="./careers.html">Careers</a></li>
+                        <li><a class="magneticAffect" href="./pricing.html">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h2>Services</h2>
+                    <ul>
+                        <li><a class="magneticAffect" href="./services.html#brand">Brand</a></li>
+                        <li><a class="magneticAffect" href="./services.html#web">Web</a></li>
+                        <li><a class="magneticAffect" href="./services.html#product">Product</a></li>
+                        <li><a class="magneticAffect" href="./services.html#motion">Motion</a></li>
+                        <li><a class="magneticAffect" href="./work.html">Work</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h2>Connect</h2>
+                    <ul>
+                        <li><a class="magneticAffect" href="https://twitter.com/axiomstudio" target="_blank"
+                                rel="noopener">Twitter / X</a></li>
+                        <li><a class="magneticAffect" href="https://www.instagram.com/axiomstudio" target="_blank"
+                                rel="noopener">Instagram</a></li>
+                        <li><a class="magneticAffect" href="https://linkedin.com/company/axiomstudio" target="_blank"
+                                rel="noopener">LinkedIn</a></li>
+                        <li><a class="magneticAffect" href="https://github.com/jawadiftikhar-dev/axiom-digital-agency"
+                                target="_blank" rel="noopener">GitHub</a></li>
+                        <li><a class="magneticAffect" href="mailto:hello@axiom.studio">Email us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <canvas class="footerParticleText footer-particle-canvas special" aria-hidden="true"></canvas>
+            <div class="footer-bottom">
+                <span>© <span id="currentYear">2026</span> Axiom Studio. Built by <a class="footer-credit-link" href="https://www.jawadiftikhar.com" target="_blank" rel="noopener">Jawad Iftikhar</a> · <a class="footer-credit-link" href="https://www.jawadiftikhar.com/projects" target="_blank" rel="noopener">All projects</a>. All rights reserved.</span>
+                <span class="footer-legal">
+                    <a href="./privacy.html">Privacy</a>
+                    <a href="./terms.html">Terms</a>
+                </span>
+                <span class="status-dot special">All systems operational</span>
+                <div class="local-times" id="localTimes">
+                    <span>London <span id="timeLondon"></span></span>
+                    <span>New York <span id="timeNY"></span></span>
+                    <span>Tokyo <span id="timeTokyo"></span></span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button class="back-to-top special magneticAffect" id="backToTop" type="button" aria-label="Back to top">
+        ↑
+    </button>
+
+    <!-- Script JS -->
+    <script src="./scripts/core.js" defer></script>
+    <script src="./scripts/interactions.js" defer></script>
+    <script src="./scripts/footer.js" defer></script>
+
+</body>
+
+</html>

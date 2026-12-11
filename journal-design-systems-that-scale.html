@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Tokens are easy, agreement is hard. An Axiom Studio essay on keeping a design system useful when the team, product and brand keep moving." />
+    <meta name="author" content="Rafael Okafor, Axiom Studio" />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:title" content="Design systems that scale without losing the plot — Axiom Journal" />
+    <meta property="og:description" content="Tokens are easy. Agreement is hard." />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Axiom Studio" />
+    <meta property="og:locale" content="en_GB" />
+    <meta property="og:url" content="https://jawadiftikhar-dev.github.io/axiom-digital-agency/journal-design-systems-that-scale.html" />
+    <meta property="og:image" content="https://jawadiftikhar-dev.github.io/axiom-digital-agency/assets/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Axiom Studio — creative digital agency" />
+    <meta property="article:published_time" content="2026-09-18" />
+    <meta property="article:author" content="Rafael Okafor" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Design systems that scale without losing the plot — Axiom Journal" />
+    <meta name="twitter:description" content="Tokens are easy. Agreement is hard." />
+    <meta name="twitter:image" content="https://jawadiftikhar-dev.github.io/axiom-digital-agency/assets/og-image.png" />
+    <meta name="theme-color" content="#0a0a0a" />
+    <title>Design Systems That Scale Without Losing the Plot — Axiom Journal</title>
+    <link rel="canonical" href="https://jawadiftikhar-dev.github.io/axiom-digital-agency/journal-design-systems-that-scale.html" />
+    <link rel="alternate" type="application/rss+xml" title="Axiom Journal" href="./feed.xml" />
+
+    <!-- Fonts -->
+    <!-- Fonts are self-hosted in /fonts (SIL OFL) -->
+    <link rel="preload" href="./fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./fonts/playfair-var-latin.woff2" as="font" type="font/woff2" crossorigin />
+
+    <!-- Favicons -->
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="./styles/base.css" />
+    <link rel="stylesheet" href="./styles/helpers.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="./styles/components.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="./styles/sections.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="./styles/interaction.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="./styles/responsive.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="./styles/pages.css" media="print" onload="this.media='all'">
+    <noscript>
+        <link rel="stylesheet" href="./styles/helpers.css">
+        <link rel="stylesheet" href="./styles/components.css">
+        <link rel="stylesheet" href="./styles/sections.css">
+        <link rel="stylesheet" href="./styles/interaction.css">
+        <link rel="stylesheet" href="./styles/responsive.css">
+        <link rel="stylesheet" href="./styles/pages.css">
+</noscript>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jawadiftikhar-dev.github.io/axiom-digital-agency/" },
+              { "@type": "ListItem", "position": 2, "name": "Journal", "item": "https://jawadiftikhar-dev.github.io/axiom-digital-agency/journal.html" },
+              { "@type": "ListItem", "position": 3, "name": "Design systems that scale", "item": "https://jawadiftikhar-dev.github.io/axiom-digital-agency/journal-design-systems-that-scale.html" }
+            ]
+          },
+          {
+            "@type": "BlogPosting",
+            "headline": "Design systems that scale without losing the plot",
+            "description": "Tokens are easy. Agreement is hard. Keeping a design system useful when everything keeps moving.",
+            "datePublished": "2026-09-18",
+            "dateModified": "2026-09-18",
+            "author": { "@type": "Person", "name": "Rafael Okafor" },
+            "publisher": { "@id": "https://jawadiftikhar-dev.github.io/axiom-digital-agency/#organization" },
+            "mainEntityOfPage": "https://jawadiftikhar-dev.github.io/axiom-digital-agency/journal-design-systems-that-scale.html",
+            "image": "https://jawadiftikhar-dev.github.io/axiom-digital-agency/assets/og-image.png",
+            "wordCount": 1000,
+            "inLanguage": "en"
+          }
+        ]
+      }
+    </script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+    <div class="noise-overlay" aria-hidden="true"></div>
+    <div class="custom-cursor" id="customCursor" aria-hidden="true"></div>
+
+    <!-- ===================== NAVIGATION ===================== -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-inner">
+            <a href="./index.html" class="nav-logo" aria-label="Axiom Studio Home">
+                <span class="brand-mark" aria-hidden="true"></span>AXIOM
+            </a>
+            <nav class="nav-links" aria-label="Main navigation">
+                <a class="magneticAffect" href="./work.html">Work</a>
+                <a class="magneticAffect" href="./services.html">Services</a>
+                <a class="magneticAffect" href="./about.html">About</a>
+                <a class="magneticAffect" href="./team.html">Team</a>
+                <a class="magneticAffect" href="./journal.html" aria-current="page">Journal</a>
+                <a class="magneticAffect" href="./contact.html">Contact</a>
+                <span class="nav-cta">
+                    <a class="nav-download" href="https://github.com/jawadiftikhar-dev/axiom-digital-agency" target="_blank" rel="noopener" aria-label="Download this free template on GitHub">
+                        <span aria-hidden="true">↓</span>
+                    </a>
+                    <a href="./contact.html" class="btn btn-primary">Start a project <span class="arrow"
+                            aria-hidden="true">↗</span></a>
+                </span>
+            </nav>
+            <button class="hamburger" id="hamburger" type="button" aria-label="Open menu" aria-expanded="false"
+                aria-controls="mobileMenu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+        <a class="magneticAffect" href="./work.html">Work</a>
+        <a class="magneticAffect" href="./services.html">Services</a>
+        <a class="magneticAffect" href="./about.html">About</a>
+        <a class="magneticAffect" href="./team.html">Team</a>
+        <a class="magneticAffect" href="./journal.html" aria-current="page">Journal</a>
+        <a class="magneticAffect" href="./contact.html">Contact</a>
+        <a class="magneticAffect" href="./pricing.html">Pricing</a>
+        <a class="magneticAffect" href="https://github.com/jawadiftikhar-dev/axiom-digital-agency" target="_blank" rel="noopener">Download Template</a>
+    </nav>
+
+    <main id="main-content" tabindex="-1">
+
+        <!-- ===================== ARTICLE HERO ===================== -->
+        <section class="page-hero" aria-labelledby="article-heading">
+            <div class="hero-bg-grid" aria-hidden="true"></div>
+            <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
+            <div class="container">
+                <nav class="crumbs" aria-label="Breadcrumb">
+                    <a href="./index.html">Home</a>
+                    <span class="sep" aria-hidden="true">/</span>
+                    <a href="./journal.html">Journal</a>
+                    <span class="sep" aria-hidden="true">/</span>
+                    <span aria-current="page">Design systems</span>
+                </nav>
+                <div class="section-label special"><span>Journal · Systems</span></div>
+                <h1 id="article-heading">Design systems that scale without losing the plot.</h1>
+                <p class="page-hero-lead">
+                    Tokens are easy. Agreement is hard. How we keep a design system useful
+                    when the team, the product and the brand all keep moving.
+                </p>
+                <div class="page-hero-meta">
+                    <span>By <strong>Rafael Okafor</strong></span>
+                    <span>Published <strong><time datetime="2026-09-18">18 Sep 2026</time></strong></span>
+                    <span>Reading time <strong>8 min</strong></span>
+                    <span>Topic <strong>Systems</strong></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== ARTICLE BODY ===================== -->
+        <article class="article-body" aria-labelledby="article-heading">
+            <div class="prose">
+                <p>
+                    Every studio has a design system story that starts well and ends in a
+                    Figma file nobody opens. The components were beautiful. The documentation
+                    was thorough. Then the roadmap changed, a new brand direction landed, and
+                    the system quietly became a museum.
+                </p>
+                <p>
+                    We have built and inherited enough systems to believe the problem is
+                    rarely technical. It is social. A design system is a set of agreements
+                    about how a team will make decisions, dressed up as a library.
+                </p>
+
+                <h2>Start with decisions, not components</h2>
+                <p>
+                    The first useful artefact is not a button. It is a short list of decisions:
+                    what we optimize for, what we refuse to do, and how we will know when the
+                    system is working. Typography scale, spacing rhythm and colour roles come
+                    after that, because they are answers to questions the decisions define.
+                </p>
+                <p>
+                    When a system starts with components, it tends to encode whatever the
+                    first product needed. When it starts with decisions, it can absorb new
+                    products without a rewrite.
+                </p>
+
+                <blockquote>
+                    A design system is a contract. The components are just the paperwork.
+                </blockquote>
+
+                <h2>Name for intent, not appearance</h2>
+                <p>
+                    <code>--blue-500</code> will betray you the day the brand goes green.
+                    <code>--accent-primary</code> survives. The same is true of components:
+                    <code>Card</code> is a shape; <code>ProjectSummary</code> is a job. Names
+                    that describe intent make the system easier to extend and much harder to
+                    misuse.
+                </p>
+
+                <h2>Version it like a product</h2>
+                <ul>
+                    <li><strong>One owner, many contributors.</strong> Someone has to have the final call, or every exception becomes a new pattern.</li>
+                    <li><strong>Deprecate loudly.</strong> A component that is “probably fine” is worse than one that is gone.</li>
+                    <li><strong>Keep a changelog humans read.</strong> “Fixed stuff” is not a changelog.</li>
+                    <li><strong>Measure adoption.</strong> If a pattern is used twice in a year, it is documentation, not a system.</li>
+                </ul>
+
+                <h2>Allow exactly one escape hatch</h2>
+                <p>
+                    Teams break systems because the system does not cover a real case, not
+                    because they enjoy chaos. Give them a sanctioned way to extend: a local
+                    pattern with a named owner, a short rationale and a review date. Then fold
+                    the good ones back in. Systems that forbid everything get ignored; systems
+                    that accept everything become a junk drawer.
+                </p>
+
+                <h2>The test that matters</h2>
+                <p>
+                    Can a new designer ship a decent screen on their first day without asking
+                    anyone? Can an engineer implement it without a call? If yes, the system is
+                    doing its job. If not, no amount of extra components will fix it.
+                </p>
+                <p>
+                    Scale is not the number of tokens. It is the number of decisions a team can
+                    make without reopening the same argument.
+                </p>
+            </div>
+
+            <div class="article-author">
+                <div class="author-avatar avatar-2" aria-hidden="true">RO</div>
+                <div class="article-author-copy">
+                    <strong>Rafael Okafor</strong>
+                    <span>Design Director, Axiom Studio · New York</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- ===================== CONTINUE READING ===================== -->
+        <section class="section-padding" aria-labelledby="related-heading">
+            <div class="container">
+                <div class="page-section-head">
+                    <div class="reveal-up">
+                        <div class="section-label special"><span>02 — Keep reading</span></div>
+                        <h2 id="related-heading" class="section-title">More from the <em class="special">journal</em>.</h2>
+                    </div>
+                    <a class="btn btn-outline reveal-up" href="./journal.html">All essays <span class="arrow"
+                            aria-hidden="true">↗</span></a>
+                </div>
+                <div class="post-grid">
+                    <a class="post-card" href="./journal-invisible-discipline.html">
+                        <span class="post-cat">Design</span>
+                        <h3>The invisible discipline of good design</h3>
+                        <p>Great design rarely announces itself.</p>
+                        <div class="post-meta">
+                            <span>04 Nov 2026 · 6 min read</span>
+                            <span class="post-arrow" aria-hidden="true">→</span>
+                        </div>
+                    </a>
+                    <a class="post-card" href="./journal-motion-with-meaning.html">
+                        <span class="post-cat">Motion</span>
+                        <h3>Motion with meaning: when animation earns its keep</h3>
+                        <p>Every transition is a claim on attention.</p>
+                        <div class="post-meta">
+                            <span>02 Jun 2026 · 5 min read</span>
+                            <span class="post-arrow" aria-hidden="true">→</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== CTA ===================== -->
+        <section class="section-padding" id="cta" aria-labelledby="cta-heading">
+            <div class="container">
+                <div class="cta-banner reveal-up special">
+                    <h2 id="cta-heading">Have a <em>brief</em>?<br />Have a <em>hunch</em>?</h2>
+                    <p>We'd love to hear about your project. Let's see if there's a fit.</p>
+                    <a href="./contact.html" class="btn btn-primary">
+                        Start the conversation
+                        <span class="arrow" aria-hidden="true">↗</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer" role="contentinfo">
+        <div class="footer-bg-mesh" aria-hidden="true"></div>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="./index.html" class="nav-logo special" aria-label="Axiom Studio Home">
+                        <span class="brand-mark" aria-hidden="true"></span>AXIOM
+                    </a>
+                    <p>
+                        Award-winning creative digital agency designing brands, websites
+                        and motion experiences that move people and metrics. Independent
+                        since 2015.
+                    </p>
+                    <div class="footer-stats">
+                        <div class="footer-stat">
+                            <div class="num special">230+</div>
+                            <div class="label">Projects</div>
+                        </div>
+                        <div class="footer-stat">
+                            <div class="num special">11</div>
+                            <div class="label">Years</div>
+                        </div>
+                        <div class="footer-stat">
+                            <div class="num special">45</div>
+                            <div class="label">Awards</div>
+                        </div>
+                    </div>
+                    <a class="footer-theme-link" href="https://github.com/jawadiftikhar-dev/axiom-digital-agency"
+                        target="_blank" rel="noopener">Download this free template <span aria-hidden="true">↗</span></a>
+                </div>
+                <div class="footer-col">
+                    <h2>Studio</h2>
+                    <ul>
+                        <li><a class="magneticAffect" href="./about.html">About</a></li>
+                        <li><a class="magneticAffect" href="./team.html">Team</a></li>
+                        <li><a class="magneticAffect" href="./journal.html">Journal</a></li>
+                        <li><a class="magneticAffect" href="./careers.html">Careers</a></li>
+                        <li><a class="magneticAffect" href="./pricing.html">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h2>Services</h2>
+                    <ul>
+                        <li><a class="magneticAffect" href="./services.html#brand">Brand</a></li>
+                        <li><a class="magneticAffect" href="./services.html#web">Web</a></li>
+                        <li><a class="magneticAffect" href="./services.html#product">Product</a></li>
+                        <li><a class="magneticAffect" href="./services.html#motion">Motion</a></li>
+                        <li><a class="magneticAffect" href="./work.html">Work</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h2>Connect</h2>
+                    <ul>
+                        <li><a class="magneticAffect" href="https://twitter.com/axiomstudio" target="_blank"
+                                rel="noopener">Twitter / X</a></li>
+                        <li><a class="magneticAffect" href="https://www.instagram.com/axiomstudio" target="_blank"
+                                rel="noopener">Instagram</a></li>
+                        <li><a class="magneticAffect" href="https://linkedin.com/company/axiomstudio" target="_blank"
+                                rel="noopener">LinkedIn</a></li>
+                        <li><a class="magneticAffect" href="https://github.com/jawadiftikhar-dev/axiom-digital-agency" target="_blank"
+                                rel="noopener">GitHub</a></li>
+                        <li><a class="magneticAffect" href="mailto:hello@axiom.studio">Email us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <canvas class="footerParticleText footer-particle-canvas special" aria-hidden="true"></canvas>
+            <div class="footer-bottom">
+                <span>© <span id="currentYear">2026</span> Axiom Studio. Built by <a class="footer-credit-link" href="https://www.jawadiftikhar.com" target="_blank" rel="noopener">Jawad Iftikhar</a> · <a class="footer-credit-link" href="https://www.jawadiftikhar.com/projects" target="_blank" rel="noopener">All projects</a>. All rights reserved.</span>
+                <span class="footer-legal">
+                    <a href="./privacy.html">Privacy</a>
+                    <a href="./terms.html">Terms</a>
+                </span>
+                <span class="status-dot special">All systems operational</span>
+                <div class="local-times" id="localTimes">
+                    <span>London <span id="timeLondon"></span></span>
+                    <span>New York <span id="timeNY"></span></span>
+                    <span>Tokyo <span id="timeTokyo"></span></span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top special magneticAffect" id="backToTop" type="button" aria-label="Back to top">
+        ↑
+    </button>
+
+    <script src="./scripts/core.js" defer></script>
+    <script src="./scripts/footer.js" defer></script>
+</body>
+
+</html>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Axiom Journal</title>
+    <link>https://jawadiftikhar-dev.github.io/axiom-digital-agency/journal.html</link>
+    <description>Essays and field notes on design, systems and motion from Axiom Studio.</description>
+    <language>en-gb</language>
+    <lastBuildDate>Thu, 10 Dec 2026 09:00:00 GMT</lastBuildDate>
+    <item>
+      <title>The invisible discipline of good design</title>
+      <link>https://jawadiftikhar-dev.github.io/axiom-digital-agency/journal-invisible-discipline.html</link>
+      <guid isPermaLink="true">https://jawadiftikhar-dev.github.io/axiom-digital-agency/journal-invisible-discipline.html</guid>
+      <pubDate>Wed, 04 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Great design rarely announces itself. A note on restraint, taste and the unglamorous work behind both.</description>
+    </item>
+    <item>
+      <title>Design systems that scale without losing the plot</title>
+      <link>https://jawadiftikhar-dev.github.io/axiom-digital-agency/journal-design-systems-that-scale.html</link>
+      <guid isPermaLink="true">https://jawadiftikhar-dev.github.io/axiom-digital-agency/journal-design-systems-that-scale.html</guid>
+      <pubDate>Fri, 18 Sep 2026 09:00:00 GMT</pubDate>
+      <description>Tokens are easy. Agreement is hard. Keeping a design system useful when everything keeps moving.</description>
+    </item>
+    <item>
+      <title>Motion with meaning: when animation earns its keep</title>
+      <link>https://jawadiftikhar-dev.github.io/axiom-digital-agency/journal-motion-with-meaning.html</link>
+      <guid isPermaLink="true">https://jawadiftikhar-dev.github.io/axiom-digital-agency/journal-motion-with-meaning.html</guid>
+      <pubDate>Tue, 02 Jun 2026 09:00:00 GMT</pubDate>
+      <description>Every transition is a claim on attention. A practical test for deciding whether an animation explains, confirms or just decorates.</description>
+    </item>
+  </channel>
+</rss>
