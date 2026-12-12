@@ -25,6 +25,9 @@ The assets are owned by **Jawad Iftikhar** and are licensed to the Axiom Studio
 website for demonstration. They are **not** covered by the MIT license that
 applies to the source code (see `LICENSE`).
 
+Any AI-assisted imagery generated for this project is licensed under these same
+terms and attributed to Jawad Iftikhar as the project owner.
+
 ## Fonts
 
 The self-hosted fonts in `/fonts` are third-party, open-source typefaces and are
