@@ -26,7 +26,8 @@ website for demonstration. They are **not** covered by the MIT license that
 applies to the source code (see `LICENSE`).
 
 Any AI-assisted imagery generated for this project is licensed under these same
-terms and attributed to Jawad Iftikhar as the project owner.
+terms and attributed to Jawad Iftikhar as the project owner. The project visuals
+were generated with Recraft V4.1 Flash V2.
 
 ## Fonts
 
