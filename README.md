@@ -4,7 +4,7 @@ A premium, multipage **digital agency website template** built with plain **HTML
 
 **Live demo:** https://jawadiftikhar-dev.github.io/axiom-digital-agency/
 
-![Axiom Studio template preview](assets/og-image.png)
+![Axiom Studio template preview](assets/images/brand/og-image.png)
 
 ## Why you'll like it
 
@@ -69,8 +69,15 @@ No installation, no `npm install`, no build step.
 axiom-digital-agency/
 ├── index.html                     # Home
 ├── about.html                     # + 15 more pages
-├── assets/                        # Optimised images, favicons, OG image
-├── fonts/                         # Self-hosted WOFF2 + OFL licenses
+├── assets/
+│   ├── ASSET-LICENSES.md           # Images, icons and font licensing
+│   ├── fonts/                     # Self-hosted WOFF2 + OFL licenses
+│   └── images/
+│       ├── brand/                 # Favicon, app icon, OG image
+│       ├── projects/              # Project imagery
+│       ├── team/                  # Team portraits
+│       ├── studio/                # Studio and spotlight imagery
+│       └── case-studies/          # Extra case-study imagery
 ├── scripts/
 │   ├── core.js                    # Preloader, cursor, nav, reveals, counters
 │   ├── portfolio.js               # Portfolio scroll, case slider, testimonials
@@ -97,7 +104,7 @@ axiom-digital-agency/
 1. **Brand tokens** live at the top of `styles/base.css` (`--accent-primary`, type scale, spacing, radii, shadows).
 2. **Content** is plain HTML in each page; search for the section comments (`<!-- ===== SECTION ... ===== -->`).
 3. **Images** are in `assets/` in AVIF, WebP and JPEG. Keep the `<picture>` pattern when swapping them.
-4. **Fonts** are in `fonts/`; the `@font-face` rules are at the top of `styles/base.css`.
+4. **Fonts** are in `assets/fonts/`; the `@font-face` rules are at the top of `styles/base.css`.
 5. **Deployment URLs** appear in canonical tags, Open Graph tags, JSON-LD, `sitemap.xml` and `feed.xml` — search for `jawadiftikhar-dev.github.io` and replace with your own domain.
 
 ## Deploy on GitHub Pages
@@ -122,8 +129,8 @@ Let's build something that actually fits your business.
 ## License
 
 - **Code:** MIT (see `LICENSE`) — free for personal and commercial use.
-- **Fonts:** SIL Open Font License 1.1 (see `fonts/OFL-*.txt`).
-- **Content & imagery:** © 2026 Jawad Iftikhar, not covered by the MIT license (see `ASSET-LICENSE.md`). Replace with your own brand copy and imagery before launching.
+- **Fonts:** SIL Open Font License 1.1 (see `assets/fonts/OFL-*.txt`).
+- **Content & imagery:** © 2026 Jawad Iftikhar, not covered by the MIT license (see `assets/ASSET-LICENSES.md`). Replace with your own brand copy and imagery before launching.
 
 ---
 
