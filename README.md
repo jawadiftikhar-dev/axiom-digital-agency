@@ -114,6 +114,7 @@ This template is free to use. If you want something **fully custom** — any kin
 - **Website & contact:** [jawadiftikhar.com](https://www.jawadiftikhar.com#contact)
 - **Email:** [hello@jawadiftikhar.com](mailto:hello@jawadiftikhar.com)
 - **WhatsApp:** [+92 307 6987496](https://wa.me/923076987496)
+- **Based in:** Islamabad, Pakistan
 - **All my projects:** [jawadiftikhar.com/projects](https://www.jawadiftikhar.com/projects)
 
 Let's build something that actually fits your business.
@@ -122,7 +123,7 @@ Let's build something that actually fits your business.
 
 - **Code:** MIT (see `LICENSE`) — free for personal and commercial use.
 - **Fonts:** SIL Open Font License 1.1 (see `fonts/OFL-*.txt`).
-- **Content & imagery:** included for demonstration. Replace with your own brand copy and licensed imagery before launching.
+- **Content & imagery:** © 2026 Jawad Iftikhar, not covered by the MIT license (see `ASSET-LICENSE.md`). Replace with your own brand copy and imagery before launching.
 
 ---
 

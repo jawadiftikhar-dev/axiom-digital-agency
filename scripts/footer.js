@@ -62,7 +62,7 @@
             minute: "2-digit",
             hour12: false,
           });
-          el.textContent = time + " · " + tz.split("/")[1].replace(/_/g, " ");
+          el.textContent = time + " · PKT";
         } catch {
           el.textContent = "--:--";
         }
@@ -71,12 +71,12 @@
       // Footer specific clocks
       const now = new Date();
       const opts = { hour: "2-digit", minute: "2-digit", hour12: false };
-      const timeLondon = document.getElementById("timeLondon");
-      const timeNY = document.getElementById("timeNY");
-      const timeTokyo = document.getElementById("timeTokyo");
-      if (timeLondon) timeLondon.textContent = now.toLocaleTimeString("en-GB", { ...opts, timeZone: "Europe/London" });
-      if (timeNY) timeNY.textContent = now.toLocaleTimeString("en-GB", { ...opts, timeZone: "America/New_York" });
-      if (timeTokyo) timeTokyo.textContent = now.toLocaleTimeString("en-GB", { ...opts, timeZone: "Asia/Tokyo" });
+      const timeIslamabad = document.getElementById("timeIslamabad");
+      const timeLahore = document.getElementById("timeLahore");
+      const timeKarachi = document.getElementById("timeKarachi");
+      if (timeIslamabad) timeIslamabad.textContent = now.toLocaleTimeString("en-GB", { ...opts, timeZone: "Asia/Karachi" });
+      if (timeLahore) timeLahore.textContent = now.toLocaleTimeString("en-GB", { ...opts, timeZone: "Asia/Karachi" });
+      if (timeKarachi) timeKarachi.textContent = now.toLocaleTimeString("en-GB", { ...opts, timeZone: "Asia/Karachi" });
     };
 
     const startClockInterval = () => {
